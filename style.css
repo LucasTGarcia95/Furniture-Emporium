@@ -1,0 +1,38 @@
+h1 {
+  background-color: black;
+  font-size: xx-large;
+  color: white;
+  text-align: center;
+  font-family: sans-serif;
+}
+h2 {text-decoration: underline;}
+
+button {
+  color: white;
+  font-style: bold;
+  font-size: larger;
+  background-color: gray;
+  text-align: center;
+}
+button:hover {background-color: white; color: black;}
+
+s {
+  color: red;
+}
+
+div {
+  border-style: solid;
+  margin-top: 1cm;
+  text-align: center;
+  padding left: 5%;
+  padding right: 5%;
+  background-color: lightgray;
+}
+
+p { color: ;
+  text-align: center;
+  font-size: large;
+  font-family: sans-serif;
+}
+
+
